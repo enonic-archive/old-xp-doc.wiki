@@ -1,0 +1,11 @@
+This repository contains Enonic XP documentation. The documentation is
+written using Sphinx (http://sphinx-doc.org/index.html) and are hosted
+on Read-the-docs (https://readthedocs.org/).
+
+We create a branch in this repository for every Enonic XP version (except patch). Master branch is always the current development branch.
+
+Here's the current state of branches:
+
+* master -> 6.0
+* 5.3 -> 5.3 (set to default)
+* 5.2 -> 5.2
