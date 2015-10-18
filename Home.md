@@ -6,7 +6,8 @@ We create a branch in this repository for every Enonic XP version (except patch)
 
 Here's the current state of branches:
 
-* master -> 6.1
-* 6.0 -> 6.0 (set to default)
+* master -> 6.2
+* 6.1 -> 6.1 (set to default)
+* 6.0 -> 6.0
 * 5.3 -> 5.3 
 * 5.2 -> 5.2
